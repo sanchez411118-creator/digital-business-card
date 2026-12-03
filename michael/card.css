@@ -1,0 +1,37 @@
+#business-card-section {
+  padding-inline: 20px;
+}
+
+.michael-card-frame {
+  container-type: inline-size;
+}
+
+#interactive-card {
+  box-shadow: none;
+  cursor: pointer;
+  transform-style: preserve-3d;
+}
+
+.michael-card a:focus-visible {
+  outline-offset: 1px;
+}
+
+@container (max-width: 390px) {
+  .michael-card .michael-card-brand { padding: 6px 12px !important; }
+  .michael-card .michael-card-logo { width: 42px !important; }
+  .michael-card .michael-card-info { padding: 10px 0 12px 12px !important; }
+  .michael-card .michael-card-name { font-size: 27px !important; line-height: 31px !important; }
+  .michael-card .michael-card-company { padding-top: 5px !important; font-size: 11px !important; line-height: 14px !important; }
+  .michael-card .michael-card-contacts { margin-top: 6px !important; font-size: 11px !important; line-height: 17px !important; }
+  .michael-card .michael-card-label { width: 33px !important; }
+  .michael-card .michael-card-scan { padding: 8px 8px 8px 5px !important; }
+  .michael-card .michael-card-footer { padding: 7px 8px 7px 12px !important; }
+  .michael-card .michael-card-address { font-size: 9px !important; line-height: 12px !important; }
+  .michael-card .michael-card-cta { padding-inline: 5px !important; }
+  .michael-card .michael-card-notice { font-size: 9px !important; line-height: 13px !important; }
+}
+
+@container (max-width: 300px) {
+  .michael-card .michael-card-name { font-size: 24px !important; line-height: 28px !important; }
+  .michael-card .michael-card-scan-caption { letter-spacing: 0 !important; }
+}

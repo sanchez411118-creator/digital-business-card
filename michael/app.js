@@ -77,7 +77,7 @@
     downloadButton.textContent = 'Preparing…';
     try {
       const anchor = document.createElement('a');
-      anchor.href = 'assets/Michael-SOAR-Business-Card.pdf?v=transparent-qr-20261106';
+      anchor.href = 'assets/Michael-SOAR-Business-Card.pdf?v=signature-layout';
       anchor.download = 'Michael-SOAR-Business-Card.pdf';
       document.body.append(anchor);
       anchor.click();
@@ -93,8 +93,16 @@
     }
   };
   downloadButton.addEventListener('click', download);
-  card.addEventListener('click', event => { if (dragged) { event.preventDefault(); dragged = false; return; } download(); });
+  card.addEventListener('click', event => {
+    if (dragged) {
+      event.preventDefault();
+      dragged = false;
+      return;
+    }
+    if (!event.target.closest('a')) download();
+  });
   card.addEventListener('keydown', event => {
+    if (event.target !== card) return;
     const steps = { ArrowUp: [-3, 0], ArrowDown: [3, 0], ArrowLeft: [0, 3], ArrowRight: [0, -3] };
     if (steps[event.key]) {
       event.preventDefault();
